@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(3, 235, 252);
+}
+.principal ul{
+    list-style: none;
+}
+.principal a{
+    text-decoration: none;
+}
+header ul{
+    display: flex;
+}
